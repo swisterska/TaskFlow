@@ -1,0 +1,24 @@
+name: taskflow_ai_example
+description: Minimal Flutter/Dart helper to call TaskFlow AI scheduling endpoint.
+version: 0.0.1
+environment:
+  sdk: ">=2.17.0 <3.0.0"
+dependencies:
+  http: ^0.13.0
+  flutter:
+    sdk: flutter
+  provider: ^6.0.5
+  shared_preferences: ^2.1.1
+  intl: ^0.18.1
+  uuid: ^3.0.7
+  google_fonts: ^4.0.4
+
+# assets and dev dependencies
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sample_tasks.json
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
